@@ -1,0 +1,5 @@
+Emulate Docker CLI using podman. Create /etc/containers/nodocker to quiet msg.
+Record 2: DIVISION_BY_ZERO
+Record 4: UNKNOWN_OPERATION
+Record 5: INVALID_NUMBER
+Record 8: INVALID_NUMBER
