@@ -17,8 +17,8 @@ submit the final CI run as a separate PDF or screenshot.
 ## 1. Starting point and Git review
 
 - Starting commit: 4c6d6a3e36c8535c60320f51fa2fc60010b27d19
-- Reused lab files, tests and examples: [identify and acknowledge]
-- Feature branch and PR: [name, URL and saved PR file in evidence/]
+- Reused lab files, tests and examples: calculator.py (arithmetic functuions), test_calculator.py (original tests), requirements-dev.txt, REQUIREMENTS.md
+- Feature branch and PR: [coursework, URL and saved PR file in evidence/]
 - Self-review: [what you checked in the diff and the outcome]
 
 ## 2. Test failure, diagnosis and fix
@@ -26,8 +26,9 @@ submit the final CI run as a separate PDF or screenshot.
 Plan this before fixing the chosen missing requirement or defect. An initially
 missing feature is acceptable; retain the test in the final suite.
 
-- Requirement and retained test: [R number, test file/function]
-- Expected result and actual failure: [your explanation]
+- Requirement and retained test: [R1, test_batch_calculator.py::test_branch_addition]
+- Expected result and actual failure: assert process_calculation("add", "5", "2") == ("OK", 7, "") was expected to return ("OK", 7, ""), but failed with the error "NotImplementedError: Complete process_calculation for the coursework" (Found in local-before.txt)
+
 - Before/fix commits: [hashes]
 - Failing/passing local runs: [commands, outcomes and saved log paths]
 - Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]

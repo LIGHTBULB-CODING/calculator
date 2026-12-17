@@ -1,0 +1,14 @@
+Enumerating objects: 28, done.
+Counting objects: 100% (28/28), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (15/15), done.
+Writing objects: 100% (24/24), 6.40 KiB | 936.00 KiB/s, done.
+Total 24 (delta 2), reused 0 (delta 0), pack-reused 0
+remote: Resolving deltas: 100% (2/2), completed with 1 local object.
+remote: 
+remote: Create a pull request for 'coursework' on GitHub by visiting:
+remote:      https://github.com/LIGHTBULB-CODING/calculator/pull/new/coursework
+remote: 
+To https://github.com/LIGHTBULB-CODING/calculator.git
+ * [new branch]      coursework -> coursework
+branch 'coursework' set up to track 'origin/coursework'.
