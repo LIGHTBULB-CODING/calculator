@@ -52,7 +52,7 @@ commit attempt has no new commit hash; identify its base commit and changes.
 - Container build/run commands and image tag: [README reference or commands]
 - Input/output transfer: [how files enter and leave the container]
 - Mixed-run interpretation: [summary, one error and later successful records]
-- Python version and Docker environment: [what you used]
+- Python version and Docker environment: Python version: 3.12, Docker version 4.9.3
 
 ## 5. Container checks in CI during development
 

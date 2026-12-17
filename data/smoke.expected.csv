@@ -1,0 +1,7 @@
+row,status,result,error_code
+1,OK,12.0,
+2,OK,14.0,
+3,OK,-400.0,
+4,OK,4.5,
+5,OK,3.75,
+6,OK,-3.0,
