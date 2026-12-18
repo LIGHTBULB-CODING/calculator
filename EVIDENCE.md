@@ -161,9 +161,11 @@ If the container produces a missing or incorrect output CSV, scripts/smoke_test.
 
 ## 6. Reproduction notes
 
-- Checkout tested during development: [commit]
-- Documented setup and commands tried: [README reference]
-- Outcome and any limitations: [your results]
+- Checkout tested during development: 571c5ea889fb4574e34189391261072db866b7c6
+- Documented setup and commands tried:
+The README commands worked, and could just be copied-and-pasted into the terminal. Only the git clone location and CD location needed to be edited.
+- Outcome and any limitations:
+All documented setup, hook installation, pytest `./scripts/check.sh`, native CSV batch, container build/run `calculator:local`, and smoke-test `./scripts/smoke_test.sh` commands succeeded cleanly on the first run with exit status 0. No code or documentation fixes were required
 
 The final fresh checkout must test the declared release commit. Record its
 outcome in `SUBMISSION.txt` after the documentation is committed, CI passes
